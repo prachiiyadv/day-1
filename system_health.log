@@ -1,0 +1,13 @@
+======== SYSTEM HEALTH CHECK ======
+Mon Jun  1 21:15:29 IST 2026
+
+CPU USAGE:
+
+MEMORY USAGE:
+
+DISK USAGE:
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  294G  281G   14G  96% /
+D:                     87G   52G   35G  61% /d
+E:                     97G  326M   96G   1% /e
+==================
